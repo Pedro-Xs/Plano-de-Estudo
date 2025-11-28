@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plano de Estudos — Sistemas para Internet (Seg-Sex)</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#93a2b8;
+      --accent1:#7dd3fc;
+      --accent2:#fda4af;
+      --accent3:#c7f9cc;
+      --glass: rgba(255,255,255,0.03);
+      --gap:12px;
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      padding:24px;
+      background:linear-gradient(180deg,var(--bg),#071026);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:18px;
+    }
+
+    h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:0.2px;
+    }
+    p.lead{
+      margin:2px 0 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .container{
+      display:grid;
+      grid-template-columns: repeat(5,1fr);
+      gap:var(--gap);
+      align-items:start;
+    }
+
+    .day{
+      background:linear-gradient(180deg,var(--card),var(--glass));
+      border-radius:12px;
+      padding:14px;
+      min-height:380px;
+      box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    .day h2{
+      margin:0 0 10px 0;
+      font-size:15px;
+    }
+
+    .slot{
+      background:rgba(255,255,255,0.02);
+      border-radius:10px;
+      padding:10px;
+      margin-bottom:10px;
+      border-left:4px solid transparent;
+      transition:transform .12s ease;
+    }
+    .slot:hover{ transform:translateY(-4px); }
+
+    .slot .time{
+      font-size:12px;
+      color:var(--muted);
+      margin-bottom:6px;
+    }
+    .slot .subject{
+      font-weight:600;
+      font-size:14px;
+      margin-bottom:6px;
+    }
+    .slot .desc{
+      font-size:13px;
+      color:var(--muted);
+      line-height:1.25;
+    }
+
+    /* color variants */
+    .c-frontend{ border-left-color: var(--accent1); }
+    .c-backend{ border-left-color: var(--accent2); }
+    .c-db { border-left-color: var(--accent3); }
+    .c-fund { border-left-color: #ffd580; } /* lógica / fund */
+    .c-redes{ border-left-color: #a78bfa; }
+    .c-design{ border-left-color: #6ee7b7; }
+    .c-ops{ border-left-color: #ffbfeb; }
+
+    /* responsive */
+    @media (max-width:900px){
+      .container{ grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width:520px){
+      header{ flex-direction:column; align-items:flex-start; gap:6px; }
+      .container{ grid-template-columns: 1fr; }
+    }
+
+    footer{
+      margin-top:18px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .badge{
+      background:rgba(255,255,255,0.03);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.02);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Plano de Estudos — Curso: Sistemas para Internet</h1>
+      <p class="lead">Grade semanal (segunda a sexta). Blocos pensados para cobrir todas as matérias do curso.</p>
+    </div>
+    <div class="badge">Seg — Sex • Manhã / Tarde / Noite</div>
+  </header>
+
+  <main class="container">
+    <!-- Segunda -->
+    <section class="day" aria-labelledby="mon">
+      <h2 id="mon">Segunda</h2>
+
+      <div class="slot c-fund">
+        <div class="time">Manhã — 1h30</div>
+        <div class="subject">Lógica de Programação</div>
+        <div class="desc">Algoritmos, pseudocódigo, estruturas condicionais e de repetição. Resolver exercícios e pequenos problemas.</div>
+      </div>
+
+      <div class="slot c-frontend">
+        <div class="time">Tarde — 2h</div>
+        <div class="subject">HTML & CSS</div>
+        <div class="desc">Layouts responsivos, semantic HTML, posicionamento CSS, Flexbox e Grid. Prática: montar página inicial.</div>
+      </div>
+
+      <div class="slot c-design">
+        <div class="time">Noite — 1h</div>
+        <div class="subject">UX/UI Básico</div>
+        <div class="desc">Princípios de usabilidade, hierarquia visual, prototipagem rápida (wireframes).</div>
+      </div>
+    </section>
+
+    <!-- Terça -->
+    <section class="day" aria-labelledby="tue">
+      <h2 id="tue">Terça</h2>
+
+      <div class="slot c-frontend">
+        <div class="time">Manhã — 1h30</div>
+        <div class="subject">JavaScript (Fundamentos)</div>
+        <div class="desc">Sintaxe, tipos, funções, DOM e eventos. Prática: script para interações simples na página.</div>
+      </div>
+
+      <div class="slot c-db">
+        <div class="time">Tarde — 2h</div>
+        <div class="subject">Banco de Dados</div>
+        <div class="desc">Modelagem ER, SQL básico (SELECT, INSERT, UPDATE, DELETE). Exercício: criar tabelas e consultas.</div>
+      </div>
+
+      <div class="slot c-redes">
+        <div class="time">Noite — 1h</div>
+        <div class="subject">Redes de Computadores (Introdução)</div>
+        <div class="desc">Camadas do modelo OSI/TCP-IP, endereçamento IP e conceitos de roteamento e switching.</div>
+      </div>
+    </section>
+
+    <!-- Quarta -->
+    <section class="day" aria-labelledby="wed">
+      <h2 id="wed">Quarta</h2>
+
+      <div class="slot c-backend">
+        <div class="time">Manhã — 1h30</div>
+        <div class="subject">Backend — Node.js / PHP (alternar)</div>
+        <div class="desc">Servidores simples, rotas, middleware. Prática: criar API REST básica (GET/POST).</div>
+      </div>
+
+      <div class="slot c-db">
+        <div class="time">Tarde — 2h</div>
+        <div class="subject">APIs & Integração com Banco</div>
+        <div class="desc">Conectar API ao banco de dados, endpoints CRUD, teste com Postman / Insomnia.</div>
+      </div>
+
+      <div class="slot c-ops">
+        <div class="time">Noite — 1h</div>
+        <div class="subject">Sistemas Operacionais / Servidores</div>
+        <div class="desc">Comandos básicos Linux, deploy simples, gerenciar processos e permissões.</div>
+      </div>
+    </section>
+
+<!--
+   
+    <section class="day" aria-labelledby="thu">
+      <h2 id="thu">Quinta</h2>
+
+      <div class="slot c-frontend">
+        <div class="time">Manhã — 1h30</div>
+        <div class="subject">Frontend Avançado (ES6+, Fetch, SPA)</div>
+        <div class="desc">Promises, async/await, consumir APIs, introdução a frameworks (conceitos de SPA).</div>
+      </div>
+
+      <div class="slot c-redes">
+        <div class="time">Tarde — 2h</div>
+        <div class="subject">Segurança e Boas Práticas</div>
+        <div class="desc">Validação, proteção contra XSS/SQL injection, HTTPS, autenticação/sessões e boas práticas.</div>
+      </div>
+
+      <div class="slot c-design">
+        <div class="time">Noite — 1h</div>
+        <div class="subject">Acessibilidade (a11y)</div>
+        <div class="desc">Semântica, atributos ARIA, contraste e navegação por teclado.</div>
+      </div>
+    </section>
+
+    
+    <section class="day" aria-labelledby="fri">
+      <h2 id="fri">Sexta</h2>
+
+      <div class="slot c-fund">
+        <div class="time">Manhã — 1h</div>
+        <div class="subject">Matemática / Raciocínio Lógico</div>
+        <div class="desc">Noções essenciais para algoritmos: bits, operações lógicas, conversões básicas.</div>
+      </div>
+
+      <div class="slot c-backend">
+        <div class="time">Tarde — 2h</div>
+        <div class="subject">Projeto Integrador / Prática</div>
+        <div class="desc">Trabalhar no projeto do curso: integrar frontend, backend e BD. Sprints curtos (Kanban).</div>
+      </div>
+
+      <div class="slot c-redes">
+        <div class="time">Noite — 1h</div>
+        <div class="subject">Metodologias Ágeis & Soft Skills</div>
+        <div class="desc">Scrum/kanban, versionamento (Git), comunicação, documentação e preparo para apresentação.</div>
+      </div>
+    </section>
+  </main>
+
+ -->
+
+  <footer>
+    <p><strong>Dicas rápidas:</strong> 1) Priorize prática — 70% código, 30% teoria. 2) Faça checkpoints semanais no Projeto Integrador. 3) Use Git para versionar e escrever commits claros.</p>
+  </footer>
+</body>
+</html>
+
